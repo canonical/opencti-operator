@@ -22,7 +22,7 @@ run "basic_deploy" {
     opencti = {
       channel = "latest/edge"
       # renovate: depName="opencti"
-      revision = 143
+      revision = 144
     }
     opensearch = {
       channel = "2/edge"
