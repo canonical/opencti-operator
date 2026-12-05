@@ -18,7 +18,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: canonical/operator-workflows/.github/workflows/generate_terraform_docs.yaml@3046da45237aa86dcdcd83c299e1380842b473cc # main
+    uses: canonical/operator-workflows/.github/workflows/generate_terraform_docs.yaml@9c7b69ac6378ef7f11ea8dd4a13cc5e7e1014340 # main
     secrets: inherit
     with:
       terraform-directory: terraform/charm,terraform/product,terraform/product/modules/rabbitmq-server,terraform/product/modules/s3-integrator
